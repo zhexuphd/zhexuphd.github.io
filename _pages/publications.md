@@ -3,7 +3,7 @@ layout: page
 permalink: /publications/
 title: publications
 description: peer-reviewed journal articles and working papers
-nav: false
+nav: true
 nav_order: 2
 ---
 
