@@ -10,19 +10,22 @@ description: "I study how online platforms govern speech and how users perceive,
   <div class="q-portrait">
     <div class="q-portrait-outline"></div>
     <div class="q-portrait-img">
-      <img src="{{ '/images/portrait-new.jpg' | relative_url }}" alt="Friederike Quint">
+      <img src="{{ '/images/portrait-new.PNG' | relative_url }}" alt="Zhe Xu">
     </div>
   </div>
   <div>
-    <p class="q-lede">I am Postdoctoral Researcher in Political Communication at the <a href="https://www.linkedin.com/company/oxford-social-media-observatory/posts/?feedView=all" target="_blank" rel="noopener">Oxford Social Media Observatory (OSMO)</a> at the Department of Politics and International Relations, University of Oxford. My research examines how online platforms govern speech—and how users perceive, interpret, and respond to content moderation decisions and mechanisms within broader and evolving patterns of social media use.</p>
+    
+<p class="q-lede">I am a <a href="https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/walter-benjamin" target="_blank" rel="noopener">Walter Benjamin Fellow</a> and Research Associate in the <a href="https://www.sw.lmu.de/ifkw/de/das-institut/organisation-und-ansprechpartner/menschen-am-ifkw/kontaktseite/zhe-xu-b7d6b0a9.html" target="_blank" rel="noopener">Department of Media and Communication</a> at <a href="https://www.lmu.de/en/" target="_blank" rel="noopener">LMU Munich</a>, where I serve as Principal Investigator of a <a href="https://www.dfg.de/" target="_blank" rel="noopener">German Research Foundation (DFG)</a> project. I am also a <a href="https://ptml.sjmc.wisc.edu/staff/xu-zhe/" target="_blank" rel="noopener">Research Fellow</a> at the <a href="https://ptml.sjmc.wisc.edu/" target="_blank" rel="noopener">Public Tech Media Lab</a>, <a href="https://www.wisc.edu/" target="_blank" rel="noopener">University of Wisconsin–Madison</a>.</p>
+
+<p class="q-lede">I hold degrees in engineering science and media studies and received my PhD in 2023 from the <a href="https://www.uni-koeln.de/en/" target="_blank" rel="noopener">University of Cologne</a>, with joint supervision from the <a href="https://www.uea.ac.uk/" target="_blank" rel="noopener">University of East Anglia</a>. At Cologne, I served as an Associate Lecturer in Media Studies and received training in natural language processing and machine learning from the <a href="https://cds.uni-koeln.de/en/" target="_blank" rel="noopener">Center for Data and Simulation Science</a> and the <a href="https://dh.phil-fak.uni-koeln.de/en/" target="_blank" rel="noopener">Department of Digital Humanities</a>. I also undertook a research stay at the <a href="https://www.lse.ac.uk/" target="_blank" rel="noopener">London School of Economics and Political Science (LSE)</a>. My research has received support from the <a href="https://www.dfg.de/" target="_blank" rel="noopener">German Research Foundation (DFG)</a>, the <a href="https://www.humboldt-foundation.de/" target="_blank" rel="noopener">Alexander von Humboldt Foundation</a>, and <a href="https://www.lmu.de/en/" target="_blank" rel="noopener">LMU Munich</a>.</p>
 
     <div class="q-chips">
-      <span>Content moderation</span>
-      <span>Platform governance</span>
       <span>Political communication</span>
-      <span>Online participation &amp; disengagement</span>
-      <span>Survey experiments</span>
       <span>Computational social science</span>
+      <span>Computational journalism</span>
+      <span>Platformization</span>
+      <span>Information manipulation</span>
+      <span>Socially responsible technology</span>
     </div>
 
     <div class="q-now">
