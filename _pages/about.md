@@ -3,7 +3,7 @@ layout: quint
 nav_key: about
 title: "About"
 permalink: /
-description: "I study how online platforms govern speech and how users perceive, interpret and respond to content moderation."
+description: "computational communication."
 ---
 
 <div class="q-hero">
