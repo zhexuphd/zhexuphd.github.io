@@ -26,6 +26,7 @@ description: "computational communication."
       <span>Socially responsible technology</span>
     </div>
 
+
 <section class="q-section">
   <div class="q-shead">
     <h2>Selected work</h2>
