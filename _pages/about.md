@@ -26,19 +26,16 @@ description: "computational communication."
       <span>Socially responsible technology</span>
     </div>
 
-    <div class="q-now">
-      <div class="q-now-row">
-        <div class="q-now-label">New paper</div>
-        <div class="q-now-title">Does the Community Understand the Community Guidelines?</div>
-        <div class="q-now-meta q-now-meta--accent">Policy &amp; Internet</div>
-      </div>
-      <!-- Next talk hidden (talk given). Uncomment to show again.
-      <div class="q-now-row">
-        <div class="q-now-label">Next talk</div>
-        <div class="q-now-title">Digital Publics Conference, University of Zurich</div>
-        <div class="q-now-meta">Zurich, Oct 2026</div>
-      </div>
-      -->
+<div class="q-now">
+  <div class="q-now-row">
+    <div class="q-now-label">Good News</div>
+    <div class="q-now-title">
+      <ul>
+        <li><strong>Sept. 2026</strong> Joined the Public Tech Media Lab at the University of Wisconsin–Madison.</li>
+        <li><strong>Nov. 2025</strong> Spent time at the London School of Economics and Political Science (LSE) as a visiting researcher, with a detour to Abbey Road and the Beatles on repeat.</li>
+        <li><strong>Sept. 2024</strong> Joined the Department of Media and Communication at LMU Munich.</li>
+        <li><strong>June 2024</strong> Awarded a €221,430 Walter Benjamin Grant by the DFG.</li>
+      </ul>
     </div>
   </div>
 </div>
