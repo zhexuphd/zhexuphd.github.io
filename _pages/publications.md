@@ -33,32 +33,6 @@ description: "Peer-reviewed articles, research reports and work in progress."
 </section>
 
 <section class="q-section">
-  <div class="q-shead"><h2>Research report</h2></div>
-
-  {%- for p in site.data.publications.reports %}
-  <div class="q-paper q-paper--first">
-    {%- if p.cover %}
-    <div class="q-thumb">
-      <span class="q-thumb-spine"></span>
-      <span class="q-thumb-img"><img src="{{ p.cover | relative_url }}" alt="{{ p.cover_alt }}"></span>
-    </div>
-    {%- else %}<div></div>{% endif %}
-    <div>
-      <h3>{{ p.title }}</h3>
-      <div class="q-authors">{{ p.authors }}</div>
-      <div class="q-venue">{{ p.venue }}</div>
-      {%- if p.note %}<div class="q-note">{{ p.note }}</div>{% endif %}
-      <div class="q-links">
-        <a class="q-primary" href="{{ p.doi }}" target="_blank" rel="noopener">{{ p.link_label | default: "Link →" }}</a>
-        {%- if p.replication %}<a href="{{ p.replication }}" target="_blank" rel="noopener">Replication data</a>{% endif %}
-      </div>
-    </div>
-    <div class="q-year">{{ p.year }}</div>
-  </div>
-  {%- endfor %}
-</section>
-
-<section class="q-section">
   <div class="q-shead q-shead--tight"><h2>Work in progress</h2></div>
   <div class="q-wip">
     {%- for w in site.data.work_in_progress %}
