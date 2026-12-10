@@ -45,11 +45,6 @@ description: "I study how online platforms govern speech and how users perceive,
   </div>
 </div>
 
-<div class="q-prose">
-  <p>I recently submitted my doctoral dissertation at the Technical University of Munich (TUM), where I worked as a research associate at the <a href="https://www.hfp.tum.de/en/digitalgovernance/home/" target="_blank" rel="noopener">Chair of Digital Governance</a>. My work was situated within the project <a href="https://www.tum.de/en/news-and-events/all-news/press-releases/details/analyse-des-verhaltens-von-social-media-plattformen" target="_blank" rel="noopener"><em>Transparency in Content Moderation</em></a>, which examines how moderation rules are designed, communicated, and understood in practice, and how these processes shape user behavior and trust in platform governance.</p>
-  <p>I continue to be involved as a research collaborator in the <a href="https://tumthinktank.de/project/content-moderation-lab/" target="_blank" rel="noopener">Content Moderation Lab</a>, incubated at the TUM Think Tank. Across projects, my research combines survey experiments, observational data, and causal inference approaches, complemented by computational analyses.</p>
-</div>
-
 <section class="q-section">
   <div class="q-shead">
     <h2>Published work</h2>
