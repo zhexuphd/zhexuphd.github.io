@@ -25,7 +25,8 @@ description: "computational communication."
       <span>Information manipulation</span>
       <span>Socially responsible technology</span>
     </div>
-
+  </div>   
+</div> 
 
 <section class="q-section">
   <div class="q-shead">
