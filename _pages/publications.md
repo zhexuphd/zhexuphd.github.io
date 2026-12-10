@@ -7,7 +7,7 @@ description: "Peer-reviewed articles, research reports and work in progress."
 ---
 
 <section class="q-section">
-  <div class="q-shead"><h2>Peer-reviewed articles</h2></div>
+  <div class="q-shead"><h2>Selected peer-reviewed articles</h2></div>
 
   {%- for p in site.data.publications.peer_reviewed %}
   <div class="q-paper{% if forloop.first %} q-paper--first{% endif %}">
