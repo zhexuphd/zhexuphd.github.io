@@ -9,13 +9,13 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Friederike Quint"
+title                    : "Zhe Xu"
 title_separator          : "-"
-name                     : &name "Friederike Quint"
-description              : &description "Doctoral Candidate and Research Associate at the Chair of Digital Governance @TUM"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://friederikequint.github.io # The base hostname & protocol for your site
+name                     : &name "Zhe Xu"
+description              : &description "Walter Benjamin Research Associate LMU Munich"   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://https://zhexuphd.github.io # The base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "friederikequint/friederikequint.github.io"
+repository               : "zhexuphd/zhexuphd.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -23,37 +23,37 @@ repository               : "friederikequint/friederikequint.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Friederike Quint"
-  pronouns         : "she/her"
-  bio              : "Doctoral candidate and research associate\n @Chair of Digital Governance, TUM"
+  name             : "Zhe Xu"
+  pronouns         : 
+  bio              : "Walter Benjamin Research Associate, LMU Munich"
   location         : "Munich"
-  employer         : "Technical University of Munich"
+  employer         : "LMU Munich"
   uri              :
-  email            : "friederike.quint@politics.ox.ac.uk"
+  email            : "zhe.xu@lmu.de"
 
   # Academic websites
   academia         :
   arxiv            :
-  googlescholar    : "https://scholar.google.com/citations?user=9AANKIQAAAAJ&hl=de"
+  googlescholar    : "https://scholar.google.com/citations?user=lxUyedYAAAAJ&hl=en"
   inspire-hep      :
   impactstory      :
-  orcid            : "https://orcid.org/0009-0006-7158-1369"
+  orcid            : "https://orcid.org/0000-0001-5732-512X"
   semantic         :
   pubmed           :
-  researchgate     : "https://www.researchgate.net/profile/Friederike-Quint?ev=hdr_xprf"
+  researchgate     : 
   scopus           :
 
   # Repositories and software development
   bitbucket        :
   codepen          :
   dribbble         :
-  github           : "friederikequint"
+  github           : "zhexuphd"
   kaggle           :
   stackoverflow    :
 
   # Social media
   artstation       :
-  bluesky          : "friederikeq.bsky.social" # Replace this with your Bluesky handle
+  bluesky          : 
   facebook         :
   flickr           :
   foursquare       :
@@ -62,7 +62,7 @@ author:
   keybase          :
   instagram        :
   lastfm           :
-  linkedin         : "friederikequint"
+  linkedin         : "drzhexu"
   mastodon         :
   medium           :
   pinterest        :
