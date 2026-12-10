@@ -29,14 +29,23 @@ description: "computational communication."
 <div class="q-now">
   <div class="q-now-row">
     <div class="q-now-label">Good News</div>
-    <div class="q-now-title">
-      <ul>
-        <li><strong>Sept. 2026</strong> Joined the Public Tech Media Lab at the University of Wisconsin–Madison.</li>
-        <li><strong>Nov. 2025</strong> Spent time at the London School of Economics and Political Science (LSE) as a visiting researcher, with a detour to Abbey Road and the Beatles on repeat.</li>
-        <li><strong>Sept. 2024</strong> Joined the Department of Media and Communication at LMU Munich.</li>
-        <li><strong>June 2024</strong> Awarded a €221,430 Walter Benjamin Grant by the DFG.</li>
-      </ul>
-    </div>
+    <div class="q-now-title">Sept. 2026 — Joined the Public Tech Media Lab at the University of Wisconsin–Madison.</div>
+    <div class="q-now-meta"></div>
+  </div>
+  <div class="q-now-row">
+    <div class="q-now-label">Nov. 2025</div>
+    <div class="q-now-title">Spent time at the London School of Economics and Political Science (LSE) as a visiting researcher, with a detour to Abbey Road and the Beatles on repeat.</div>
+    <div class="q-now-meta"></div>
+  </div>
+  <div class="q-now-row">
+    <div class="q-now-label">Sept. 2024</div>
+    <div class="q-now-title">Joined the Department of Media and Communication at LMU Munich.</div>
+    <div class="q-now-meta"></div>
+  </div>
+  <div class="q-now-row">
+    <div class="q-now-label">June 2024</div>
+    <div class="q-now-title">Awarded a €221,430 Walter Benjamin Grant by the DFG.</div>
+    <div class="q-now-meta"></div>
   </div>
 </div>
 
