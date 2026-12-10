@@ -26,24 +26,6 @@ description: "computational communication."
       <span>Socially responsible technology</span>
     </div>
 
-<div class="q-now">
-      <div class="q-now-row">
-        <div class="q-now-label">New paper</div>
-        <div class="q-now-title">Prioritizing Journalistic Norms or Humanitarian Values?</div>
-        <div class="q-now-meta q-now-meta--accent">JMCQ</div>
-      </div>
-      <!-- Next talk hidden (talk given). Uncomment to show again.
-      <div class="q-now-row">
-        <div class="q-now-label">Next talk</div>
-        <div class="q-now-title">Digital Publics Conference, University of Zurich</div>
-        <div class="q-now-meta">Zurich, Oct 2026</div>
-      </div>
-      -->
-    </div>
-  </div>
-</div>
-
-
 <section class="q-section">
   <div class="q-shead">
     <h2>Selected work</h2>
