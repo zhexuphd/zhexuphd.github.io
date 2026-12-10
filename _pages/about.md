@@ -43,33 +43,6 @@ description: "Computational communication."
       <span>Information manipulation</span>
       <span>Socially responsible technology</span>
     </div>
-
-    <div class="q-shead q-shead--tight">
-      <h2>Good News</h2>
-    </div>
-
-    <div class="q-now">
-      <div class="q-now-row">
-        <div class="q-now-label">Sept. 2026</div>
-        <div class="q-now-title">Joined the Public Tech Media Lab at the University of Wisconsin–Madison.</div>
-        <div class="q-now-meta q-now-meta--accent">UW–Madison</div>
-      </div>
-      <div class="q-now-row">
-        <div class="q-now-label">Nov. 2025</div>
-        <div class="q-now-title">Spent time at the London School of Economics and Political Science (LSE) as a visiting researcher, with a detour to Abbey Road and the Beatles on repeat.</div>
-        <div class="q-now-meta q-now-meta--accent">LSE</div>
-      </div>
-      <div class="q-now-row">
-        <div class="q-now-label">Sept. 2024</div>
-        <div class="q-now-title">Joined the Department of Media and Communication at LMU Munich.</div>
-        <div class="q-now-meta q-now-meta--accent">LMU</div>
-      </div>
-      <div class="q-now-row">
-        <div class="q-now-label">June 2024</div>
-        <div class="q-now-title">Awarded a €221,430 Walter Benjamin Grant by the DFG.</div>
-        <div class="q-now-meta q-now-meta--accent">DFG</div>
-      </div>
-    </div>
   </div>
 </div>
 
