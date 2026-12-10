@@ -30,7 +30,7 @@ description: "Computational communication."
       <a href="https://dh.phil-fak.uni-koeln.de/en/" target="_blank" rel="noopener">Department of Digital Humanities</a>. I also undertook a research stay at the
       <a href="https://www.lse.ac.uk/" target="_blank" rel="noopener">London School of Economics and Political Science (LSE)</a>.
       My research has received support from the
-      <a href="https://www.dfg.de/" target="_blank" rel="noopener">German Research Foundation (DFG)</a>,
+      <a href="https://www.dfg.de/" target="_blank" rel="noopener">DFG</a>,
       the <a href="https://www.humboldt-foundation.de/" target="_blank" rel="noopener">Alexander von Humboldt Foundation</a>, and
       <a href="https://www.lmu.de/en/" target="_blank" rel="noopener">LMU Munich</a>.
     </p>
