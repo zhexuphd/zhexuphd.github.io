@@ -5,7 +5,7 @@
    ------------------------------------------------------------------ */
 
 :root{
-  --page:      #F7F6F3;   /* page background            */
+  --page:      #FFFFFF;   /* page background            */
   --surface:   #FFFFFF;   /* cards, profile-link band   */
   --sage-tint: #EEF0EB;   /* secondary surface          */
   --rule:      #E3E1DC;   /* rules and borders          */
