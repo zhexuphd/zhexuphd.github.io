@@ -109,12 +109,11 @@ img{max-width:100%}
 
 /* ---------- hero -------------------------------------------------- */
 
-.q-hero{display:grid;grid-template-columns:264px 1fr;gap:56px;padding:44px 0 0;align-items:start}
-
-.q-portrait{position:relative;height:330px}
-.q-portrait-outline{position:absolute;left:14px;top:14px;right:-14px;bottom:-14px;border:1px solid var(--arch);border-radius:132px 132px 8px 8px}
-.q-portrait-img{position:absolute;inset:0;border-radius:132px 132px 8px 8px;overflow:hidden;background:var(--sage-tint)}
-.q-portrait-img img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.q-hero{display:grid;grid-template-columns:170px 1fr;gap:48px;padding:44px 0 0;align-items:start}
+.q-portrait{position:relative;height:220px}
+.q-portrait-outline{display:none}
+.q-portrait-img{position:relative;width:100%;height:100%;border-radius:8px;overflow:hidden;background:transparent}
+.q-portrait-img img{width:100%;height:100%;object-fit:contain;object-position:center;display:block}
 
 .q-lede{font-size:17px;line-height:1.7;color:var(--text-2);margin:0;max-width:52ch;font-weight:300}
 
