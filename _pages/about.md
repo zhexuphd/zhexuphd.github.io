@@ -45,7 +45,7 @@ description: "computational communication."
 
 <section class="q-section">
   <div class="q-shead">
-    <h2>Published work</h2>
+    <h2>Selected work</h2>
     <a class="q-kicker q-kicker--accent" href="{{ '/publications/' | relative_url }}">All research →</a>
   </div>
   <div class="q-shelf">
