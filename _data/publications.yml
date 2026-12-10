@@ -16,7 +16,7 @@ peer_reviewed:
     short_venue: "Journalism &amp; Mass Communication Quarterly, 2026"
     year: 2026
     doi: "https://journals.sagepub.com/doi/10.1177/10776990261496827"
-    cover: "/images/covers/policy-internet.jpg"
+    cover: "/images/covers/s3.jpg"
     cover_alt: "Cover of the Policy &amp; Internet article"
     replication: "https://github.com/zhexuphd/bertopic4news"
     featured: true
@@ -28,7 +28,7 @@ peer_reviewed:
     short_venue: "International Communication Gazette 86(8), 2024"
     year: 2024
     doi: "https://journals.sagepub.com/doi/10.1177/17480485231216583"
-    cover: "/images/covers/policy-internet.jpg"
+    cover: "/images/covers/s2.jpg"
     cover_alt: "Cover of the Policy &amp; Internet article"
     replication:  # TODO: add the replication data URL
     featured: true
@@ -40,7 +40,7 @@ peer_reviewed:
     short_venue: "The Communication Review 25(3–4), 2022"
     year: 2022
     doi: "https://doi.org/10.1080/10714421.2022.2129118"
-    cover: "/images/covers/policy-internet.jpg"
+    cover: "/images/covers/s1.jpg"
     cover_alt: "Cover of the Policy &amp; Internet article"
     replication:    # TODO: add the replication data URL
     featured: true
