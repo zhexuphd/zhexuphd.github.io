@@ -9,12 +9,3 @@ main:
   - title: "Research"
     url: /publications/
     key: research
-  - title: "Talks"
-    url: /talks/
-    key: talks
-  - title: "Teaching"
-    url: /teaching/
-    key: teaching
-  - title: "Fun Projects"
-    url: /projectsforfun/
-    key: fun
