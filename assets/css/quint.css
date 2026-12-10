@@ -337,9 +337,9 @@ img{max-width:100%}
   .q-pagehead h1{font-size:27px;max-width:none}
 
   .q-hero{grid-template-columns:1fr;gap:26px;padding-top:28px}
-  .q-portrait{height:196px;max-width:164px}
-  .q-portrait-img{border-radius:82px 82px 6px 6px}
-  .q-portrait-outline{right:0;bottom:0;left:8px;top:8px;border-radius:82px 82px 6px 6px}
+  .q-portrait{width:140px;height:180px;max-width:100%}
+  .q-portrait-img{border-radius:8px}
+  .q-portrait-outline{display:none}
   .q-lede{font-size:16px;max-width:none}
 
   .q-now-row{grid-template-columns:1fr;gap:4px}
