@@ -29,8 +29,8 @@ description: "computational communication."
 <div class="q-now">
       <div class="q-now-row">
         <div class="q-now-label">New paper</div>
-        <div class="q-now-title">Does the Community Understand the Community Guidelines?</div>
-        <div class="q-now-meta q-now-meta--accent">Policy & Internet</div>
+        <div class="q-now-title">Prioritizing Journalistic Norms or Humanitarian Values?</div>
+        <div class="q-now-meta q-now-meta--accent">Journalism & Mass Communication Quarterly</div>
       </div>
       <!-- Next talk hidden (talk given). Uncomment to show again.
       <div class="q-now-row">
